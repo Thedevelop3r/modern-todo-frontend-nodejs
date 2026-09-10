@@ -1,5 +1,9 @@
 # Modern Todo Application Frontend
 
+#Notice
+- The latest well polished updated (UI-Logic-Animations) version of this application is available at https://github.com/Thedevelop3r/modern-todo-next
+
+
 written by [Bilal Amjad](https://github.com/Thedevelop3r) in Nextjs 14 and Tailwindcss - (typescript)
 
 ## Dashboard
