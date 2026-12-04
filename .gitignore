@@ -20,6 +20,8 @@
 .DS_Store
 *.pem
 
+#visual-studio-config
+
 # debug
 npm-debug.log*
 yarn-debug.log*
